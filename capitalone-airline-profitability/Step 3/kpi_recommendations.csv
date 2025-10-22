@@ -1,0 +1,7 @@
+KPI,Definition,Why
+Load Factor (Occupancy%),Passenger-legs / (Seats × Legs),Core revenue driver & capacity utilization
+On-time Performance (%),% flights with dep+arr delay ≤ 15 min,Aligns with brand and reduces delay cost
+CASM,Cost per Available Seat Mile = Cost / (Seats × Miles),Industry efficiency benchmark
+RASM,Revenue per Available Seat Mile = Revenue / (Seats × Miles),Revenue efficiency benchmark
+Profit Margin per Route,(Revenue − Cost) / Revenue,Route sustainability
+Customer Satisfaction / NPS,Survey-derived score,Brand health & retention
