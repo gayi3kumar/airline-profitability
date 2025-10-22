@@ -1,10 +1,10 @@
-# Capital One Airline Profitability Challenge
+# Airline Profitability Challenge
 
 End-to-end analysis exploring route profitability, breakeven insights, and KPI recommendations for an airline portfolio.  
 This repository contains a reproducible Jupyter notebook, data-quality artifacts, visual outputs, and CSV summaries.
 
 ## 🔍 What’s inside
-- **Source Code**: `Source Code/CapitalOne_Airline_Challenge.ipynb` (main analysis notebook)
+- **Source Code**: `Source Code/   One_Airline_Challenge.ipynb` (main analysis notebook)
 - **Data Quality**: `Step 2/` and `Source Code/data_quality_report.md` (checks, metadata, and rules)
 - **Results & Visuals**: `Step 3/` (plots + CSVs for breakeven, profit ranking, busiest routes, KPIs)
 
@@ -15,8 +15,8 @@ This repository contains a reproducible Jupyter notebook, data-quality artifacts
 ## 🚀 Quickstart
 ```bash
 # 1) Clone your own repo (after you push this code)
-git clone https://github.com/<your-username>/capitalone-airline-profitability.git
-cd capitalone-airline-profitability
+git clone https://github.com/<your-username>/   one-airline-profitability.git
+cd    one-airline-profitability
 
 # 2) Create a virtual environment (recommended)
 python -m venv .venv
@@ -29,14 +29,14 @@ source .venv/bin/activate
 pip install -r requirements.txt
 
 # 4) Open the notebook
-jupyter notebook "Source Code/CapitalOne_Airline_Challenge.ipynb"
+jupyter notebook "Source Code/   One_Airline_Challenge.ipynb"
 ```
 
 ## 📁 Repository structure
 ```
-capitalone-airline-profitability/
+airline-profitability/
 ├─ Source Code/
-│  ├─ CapitalOne_Airline_Challenge.ipynb
+│  ├─ Airline_Challenge.ipynb
 │  └─ data_quality_report.md
 ├─ Step 2/
 │  ├─ data_quality_report.md
